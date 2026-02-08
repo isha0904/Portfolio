@@ -9,44 +9,47 @@ export const About = () => {
       <h2 className={styles.title}>About</h2>
       <div className={styles.content}>
         <img
-          src={getImageUrl("about", "aboutImage.png")}
+          src={getImageUrl("about", "frames.png")}
           alt="Me sitting with a Laptop."
           className={styles.aboutImage}
         />
         <ul className={styles.aboutItems}>
           <li className={styles.aboutItem}>
-            <img src={getImageUrl("about", "aiImg.png")} alt="AI" />
             <div className={styles.aboutItemText}>
-              <h3>Artificial Intelligence and Machine Learning Enthusiast</h3>
+              <h3>About Me</h3>
               <p>
-                I’m passionate about building intelligent systems that make
-                technology more helpful, intuitive, and inclusive.
+                ● Final year B.Tech Computer Engineering student (CGPA: 8.42)
+                with Honors in Data Science & Machine Learning at MKSSS's
+                Cummins College of Engineering for Women, Pune. <br></br>●
+                Strong interest in building real world software through problem
+                solving and hands-on development.
               </p>
             </div>
           </li>
 
           <li className={styles.aboutItem}>
-            <img src={getImageUrl("about", "uiIcon.png")} alt="UI Icon" />
             <div className={styles.aboutItemText}>
-              <h3>Full-Stack Explorer</h3>
+              <h3>Achievements</h3>
               <p>
-                I enjoy building end-to-end solutions—from managing data behind
-                the scenes to creating clean, functional interfaces that bring
-                ideas to life.
+                ● Winner of Synapse 2.0 ML Hackathon (AICVS x GDG) for an NLP
+                translation system. <br />
+                ● Top 10 finalist at DSA Craft Hackathon sponsered by BNY Mellon{" "}
+                <br />
+                ● Selected among Top 50 students in Citi Bridge Program 2025.{" "}
+                <br />● Graduated from Adobe Career Academy (2024) program.
               </p>
             </div>
           </li>
 
           <li className={styles.aboutItem}>
-            <img
-              src={getImageUrl("about", "creative.png")}
-              alt="Creative Icon"
-            />
             <div className={styles.aboutItemText}>
-              <h3>Creative and Changemaker</h3>
+              <h3>Leadership & Volunteering</h3>
               <p>
-                I love to explore new avenues, spread joy, and make a positive
-                impact wherever possible.
+                ● General Secretary at Yerwada Club, Bhumi Pune (NGO) and
+                recipient of the Bhumi's Gem Award as City PR Lead. <br />
+                ● Led 5+ events and engaged 100+ volunteers through PR and
+                community initiatives. <br />● PR and Design Team Lead for the
+                Math Club and Student Representative at SWE, Cummins College.
               </p>
             </div>
           </li>
