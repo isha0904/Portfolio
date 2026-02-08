@@ -17,40 +17,57 @@ export const About = () => {
           <li className={styles.aboutItem}>
             <div className={styles.aboutItemText}>
               <h3>About Me</h3>
-              <p>
-                ● Final year B.Tech Computer Engineering student (CGPA: 8.42)
-                with Honors in Data Science & Machine Learning at MKSSS's
-                Cummins College of Engineering for Women, Pune. <br></br>●
-                Strong interest in building real world software through problem
-                solving and hands-on development.
-              </p>
+              <ul className={styles.aboutList}>
+                <li>
+                  Final year B.Tech Computer Engineering student (CGPA: 8.42)
+                  with Honors in Data Science & Machine Learning at MKSSS's
+                  Cummins College of Engineering for Women, Pune.
+                </li>
+                <li>
+                  Strong interest in building real world software through
+                  problem solving and hands-on development.
+                </li>
+              </ul>
             </div>
           </li>
 
           <li className={styles.aboutItem}>
             <div className={styles.aboutItemText}>
               <h3>Achievements</h3>
-              <p>
-                ● Winner of Synapse 2.0 ML Hackathon (AICVS x GDG) for an NLP
-                translation system. <br />
-                ● Top 10 finalist at DSA Craft Hackathon sponsered by BNY Mellon{" "}
-                <br />
-                ● Selected among Top 50 students in Citi Bridge Program 2025.{" "}
-                <br />● Graduated from Adobe Career Academy (2024) program.
-              </p>
+              <ul className={styles.aboutList}>
+                <li>
+                  Winner of Synapse 2.0 ML Hackathon (AICVS x GDG) for an NLP
+                  translation system.
+                </li>
+                <li>
+                  Top 10 finalist at DSA Craft Hackathon sponsered by BNY
+                  Mellon.
+                </li>
+                <li>
+                  Selected among Top 50 students in Citi Bridge Program 2025.
+                </li>
+                <li>Graduated from Adobe Career Academy (2024) program.</li>
+              </ul>
             </div>
           </li>
 
           <li className={styles.aboutItem}>
             <div className={styles.aboutItemText}>
               <h3>Leadership & Volunteering</h3>
-              <p>
-                ● General Secretary at Yerwada Club, Bhumi Pune (NGO) and
-                recipient of the Bhumi's Gem Award as City PR Lead. <br />
-                ● Led 5+ events and engaged 100+ volunteers through PR and
-                community initiatives. <br />● PR and Design Team Lead for the
-                Math Club and Student Representative at SWE, Cummins College.
-              </p>
+              <ul className={styles.aboutList}>
+                <li>
+                  General Secretary at Yerwada Club, Bhumi Pune (NGO) and
+                  recipient of the Bhumi's Gem Award as City PR Lead.
+                </li>
+                <li>
+                  Led 5+ events and engaged 100+ volunteers through PR and
+                  community initiatives.
+                </li>
+                <li>
+                  PR and Design Team Lead for the Math Club and Student
+                  Representative at SWE, Cummins College.
+                </li>
+              </ul>
             </div>
           </li>
         </ul>

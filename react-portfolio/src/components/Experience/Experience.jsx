@@ -8,43 +8,58 @@ export const Experience = () => {
   return (
     <section className={styles.container} id="experience">
       <h2 className={styles.title}>Experience</h2>
-      <div className={styles.content}>
-        <div className={styles.skills}>
-          {skills.map((skill, id) => {
-            return (
-              <div key={id} className={styles.skill}>
-                <div className={styles.skillImageContainer}>
+
+      <div className={styles.mainBlock}>
+        <div className={styles.content}>
+          <ul className={styles.history}>
+            {history.map((historyItem, id) => {
+              return (
+                <li key={id} className={styles.historyItem}>
                   <img
-                    src={getImageUrl("skills", skill.imageSrc)}
-                    alt={skill.title}
+                    src={getImageUrl("history", historyItem.imageSrc)}
+                    alt={`${historyItem.organisation} Logo`}
+                    className={styles.companyLogo}
                   />
-                </div>
-                <p>{skill.title}</p>
+
+                  <div className={styles.historyItemDetails}>
+                    <div className={styles.historyHeader}>
+                      <div>
+                        <h3>{historyItem.name}</h3>
+                        <h4>{historyItem.organisation}</h4>
+                      </div>
+
+                      <p className={styles.duration}>
+                        {historyItem.startDate} - {historyItem.endDate}
+                      </p>
+                    </div>
+
+                    <ul>
+                      {historyItem.experiences.map((experience, id) => {
+                        return <li key={id}>{experience}</li>;
+                      })}
+                    </ul>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className={styles.skillsSection}>
+            {skills.map((skillGroup, id) => (
+              <div key={id} className={styles.skillGroup}>
+                <h3 className={styles.skillCategory}>{skillGroup.category}</h3>
+
+                <ul className={styles.skillList}>
+                  {skillGroup.items.map((item, index) => (
+                    <li key={index} className={styles.skillItem}>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            );
-          })}
+            ))}
+          </div>
         </div>
-        <ul className={styles.history}>
-          {history.map((historyItem, id) => {
-            return (
-              <li key={id} className={styles.historyItem}>
-                {/* <img
-                  src={getImageUrl("history", historyItem.imageSrc)}
-                  alt={`${historyItem.organization} Logo`}
-                /> */}
-                <div className={styles.historyItemDetails}>
-                  <h3>{`${historyItem.name}`}</h3>
-                  <h4>{`${historyItem.organisation}`}</h4>
-                  <ul>
-                    {historyItem.experiences.map((experience, id) => {
-                      return <li key={id}>{experience}</li>;
-                    })}
-                  </ul>
-                </div>
-              </li>
-            );
-          })}
-        </ul>
       </div>
     </section>
   );

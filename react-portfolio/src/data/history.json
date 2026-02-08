@@ -1,38 +1,27 @@
 [
   {
-    "name": "ReviewVaani",
-    "organisation": "Synapse2.0 Hackathon",
-    "startDate": "2023",
-    "endDate": "2023",
+    "name": "Digital Intern",
+    "organisation": "BP (British Petroleum)",
+    "startDate": "June 2025",
+    "endDate": "July 2025",
     "experiences": [
-      "Translated Amazon product reviews from English to Bengali & Marathi",
-      "Used NLLB-200-Distilled-600M, Transformer, Hugging Face, Tokenizer",
-      "Winner of the Synapse2.0 ML Hackathon"
+      "Engineered automated data pipelines using Azure Data Factory and Databricks for API-based ingestion.",
+      "Enhanced compliance automation scripts using PowerShell to fix report bugs and automate notifications.",
+      "Refactored Azure Function Apps with improved error handling and reporting for maintainability.",
+      "Worked in an agile environment, collaborating with cross-functional teams and owning assigned tasks."
     ],
-    "imageSrc": "reviewvaani.png"
+    "imageSrc": "bp.png"
   },
   {
-    "name": "Blood Bank Management System",
-    "organisation": "DBMS Academic Project",
-    "startDate": "2022",
-    "endDate": "2022",
+    "name": "Research Project Intern",
+    "organisation": "Bhabha Atomic Research Center (B.A.R.C)",
+    "startDate": "August 2025",
+    "endDate": "December 2025",
     "experiences": [
-      "Implemented a full-fledged system for donors, receivers, and blood banks",
-      "Used MySQL, PL/SQL, Python (Tkinter, MySQL connector)",
-      "Managed blood inventory and user authentication"
+      "Conducting Android development research for secure digital ID card systems with multi-level access control.",
+      "Analyzing and comparing smart card technologies to evaluate security, usability, and performance.",
+      "Implementing CRUD operations for smart card data to support secure storage and access management."
     ],
-    "imageSrc": "bloodbank.png"
-  },
-  {
-    "name": "GoYoga",
-    "organisation": "3DS-IGNYT Hackathon by Dassault Systems",
-    "startDate": "2021",
-    "endDate": "2021",
-    "experiences": [
-      "Built a gesture-based model for yoga posture correction.",
-      "Used Flask API, Mediapipe, OpenCV, HTML/CSS",
-      "Finalist (Top 5) at 3DS-IGNYT Hackathon"
-    ],
-    "imageSrc": "goyoga.png"
+    "imageSrc": "barc.png"
   }
 ]

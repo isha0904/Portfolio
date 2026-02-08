@@ -1,30 +1,49 @@
 [
-    {
-      "title": "HTML",
-      "imageSrc": "html.png"
-    },
-    {
-      "title": "CSS",
-      "imageSrc": "css.png"
-    },
-    {
-      "title": "React",
-      "imageSrc": "react.png"
-    },
-    {
-      "title": "Node",
-      "imageSrc": "node.png"
-    },
-    {
-      "title": "GraphQL",
-      "imageSrc": "graphql.png"
-    },
-    {
-      "title": "MongoDB",
-      "imageSrc": "mongodb.png"
-    },
-    {
-      "title": "Figma",
-      "imageSrc": "figma.png"
-    }
-  ]
+  {
+    "category": "Cloud / DevOps",
+    "items": [
+      "AWS Cloud tools",
+      "Microsoft Azure",
+      "Azure Data Factory",
+      "Azure Functions"      
+    ]
+  },
+  {
+    "category": "Programming",
+    "items": [
+      "Python",
+      "C++",
+      "Java (Basics)",
+      "PowerShell",
+      "SQL"
+    ]
+  },
+  {
+    "category": "CS Core Concepts",
+    "items": [
+      "Data Structures and Algorithms",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Object Oriented Programming",
+      "Advanced Machine Learning",
+      "NLP"
+    ]
+  },
+  {
+    "category": "Tools / Analytics",
+    "items": [
+      "Power BI",
+      "Git/GitHub"
+    ]
+  },
+  {
+    "category": "Frontend",
+    "items": [
+      "React",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  }
+]
