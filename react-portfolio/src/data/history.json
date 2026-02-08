@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ReviewVaani",
+    "organisation": "Synapse2.0 Hackathon",
+    "startDate": "2023",
+    "endDate": "2023",
+    "experiences": [
+      "Translated Amazon product reviews from English to Bengali & Marathi",
+      "Used NLLB-200-Distilled-600M, Transformer, Hugging Face, Tokenizer",
+      "Winner of the Synapse2.0 ML Hackathon"
+    ],
+    "imageSrc": "reviewvaani.png"
+  },
+  {
+    "name": "Blood Bank Management System",
+    "organisation": "DBMS Academic Project",
+    "startDate": "2022",
+    "endDate": "2022",
+    "experiences": [
+      "Implemented a full-fledged system for donors, receivers, and blood banks",
+      "Used MySQL, PL/SQL, Python (Tkinter, MySQL connector)",
+      "Managed blood inventory and user authentication"
+    ],
+    "imageSrc": "bloodbank.png"
+  },
+  {
+    "name": "GoYoga",
+    "organisation": "3DS-IGNYT Hackathon by Dassault Systems",
+    "startDate": "2021",
+    "endDate": "2021",
+    "experiences": [
+      "Built a gesture-based model for yoga posture correction.",
+      "Used Flask API, Mediapipe, OpenCV, HTML/CSS",
+      "Finalist (Top 5) at 3DS-IGNYT Hackathon"
+    ],
+    "imageSrc": "goyoga.png"
+  }
+]
